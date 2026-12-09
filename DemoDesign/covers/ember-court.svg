@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <rect width="600" height="800" fill="#6E2A2A"/>
+  <rect x="150" y="250" width="170" height="250" rx="12" fill="#F4E9D8" transform="rotate(-12 235 375)"/>
+  <rect x="270" y="240" width="170" height="250" rx="12" fill="#E7B65B" transform="rotate(10 355 365)"/>
+  <circle cx="355" cy="365" r="34" fill="#6E2A2A"/>
+  <text x="40" y="720" fill="#FFFFFF" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700">Ember Court</text>
+</svg>

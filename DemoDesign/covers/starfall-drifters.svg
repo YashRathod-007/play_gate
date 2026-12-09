@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <rect width="600" height="800" fill="#2B2A4C"/>
+  <circle cx="430" cy="230" r="120" fill="#F2C14E"/>
+  <circle cx="470" cy="200" r="120" fill="#2B2A4C"/>
+  <polygon points="90,560 300,430 510,560 300,520" fill="#9270C5"/>
+  <circle cx="120" cy="150" r="6" fill="#fff"/><circle cx="200" cy="90" r="4" fill="#fff"/><circle cx="520" cy="420" r="5" fill="#fff"/>
+  <text x="40" y="720" fill="#FFFFFF" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700">Starfall Drifters</text>
+</svg>

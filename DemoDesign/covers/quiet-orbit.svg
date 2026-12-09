@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <rect width="600" height="800" fill="#14172B"/>
+  <circle cx="300" cy="360" r="170" fill="none" stroke="#3C4170" stroke-width="3"/>
+  <circle cx="300" cy="360" r="95" fill="#E8E6F2"/>
+  <circle cx="300" cy="190" r="16" fill="#F2C14E"/>
+  <circle cx="120" cy="120" r="4" fill="#fff"/><circle cx="500" cy="540" r="4" fill="#fff"/><circle cx="460" cy="110" r="3" fill="#fff"/>
+  <text x="40" y="720" fill="#FFFFFF" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700">Quiet Orbit</text>
+</svg>

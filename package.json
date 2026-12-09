@@ -1,0 +1,14 @@
+{
+  "name": "playgate-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Owner-side Nodemailer key-issuing CLI for PlayGate",
+  "scripts": {
+    "issue": "node tools/issue_key.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "nodemailer": "^6.9.16"
+  }
+}

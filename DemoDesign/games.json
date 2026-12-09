@@ -1,0 +1,98 @@
+[
+  {
+    "id": "starfall-drifters",
+    "title": "Starfall Drifters",
+    "tagline": "Salvage the wreckage of a broken star lane.",
+    "description": "A calm space-salvage adventure. Pilot a small hauler through drifting debris fields, trade with passing crews and rebuild your ship one part at a time.",
+    "genre": "Adventure",
+    "version": "1.2.0",
+    "released": "2025-03-14",
+    "tier": "free",
+    "file": "starfall-drifters.zip",
+    "requirements": "Windows 10 64-bit, 8 GB RAM, DirectX 11 GPU"
+  },
+  {
+    "id": "ironvale-tactics",
+    "title": "Ironvale Tactics",
+    "tagline": "Command a mountain garrison, one turn at a time.",
+    "description": "Turn-based tactics on hand-built hex maps. Recruit squads, hold narrow passes and plan supply routes through three seasons of campaign.",
+    "genre": "Strategy",
+    "version": "2.0.1",
+    "released": "2025-08-02",
+    "tier": "free",
+    "file": "ironvale-tactics.zip",
+    "requirements": "Windows 10 64-bit, 8 GB RAM, DirectX 11 GPU"
+  },
+  {
+    "id": "hollow-pines",
+    "title": "Hollow Pines",
+    "tagline": "A quiet town. A loud secret.",
+    "description": "A first-person mystery set in a snowed-in forest town. Talk to residents, collect clues and decide who to trust before the road reopens.",
+    "genre": "Mystery",
+    "version": "1.0.4",
+    "released": "2024-11-21",
+    "tier": "free",
+    "file": "hollow-pines.zip",
+    "requirements": "Windows 10 64-bit, 12 GB RAM, DirectX 12 GPU"
+  },
+  {
+    "id": "tidebreaker",
+    "title": "Tidebreaker",
+    "tagline": "Build the harbour that holds back the sea.",
+    "description": "A coastal city builder about tides, storms and keeping a harbour town alive. Manage trade, defences and a growing fleet.",
+    "genre": "Simulation",
+    "version": "0.9.7",
+    "released": "2025-10-10",
+    "tier": "plus",
+    "file": "tidebreaker.zip",
+    "requirements": "Windows 10 64-bit, 16 GB RAM, DirectX 12 GPU"
+  },
+  {
+    "id": "ember-court",
+    "title": "Ember Court",
+    "tagline": "Politics, one card at a time.",
+    "description": "A card-driven court drama. Build alliances, trade favours and survive a season of rival houses with a deck that changes every night.",
+    "genre": "Card",
+    "version": "1.4.2",
+    "released": "2025-05-30",
+    "tier": "plus",
+    "file": "ember-court.zip",
+    "requirements": "Windows 10 64-bit, 8 GB RAM, DirectX 11 GPU"
+  },
+  {
+    "id": "paper-kingdoms",
+    "title": "Paper Kingdoms",
+    "tagline": "Fold a world, then defend it.",
+    "description": "A papercraft tower-defence puzzler. Fold terrain, place guardians and protect a tiny kingdom from waves of ink.",
+    "genre": "Puzzle",
+    "version": "1.1.0",
+    "released": "2025-01-18",
+    "tier": "plus",
+    "file": "paper-kingdoms.zip",
+    "requirements": "Windows 10 64-bit, 8 GB RAM, DirectX 11 GPU"
+  },
+  {
+    "id": "quiet-orbit",
+    "title": "Quiet Orbit",
+    "tagline": "One station. Eleven crew. Zero signal.",
+    "description": "A survival management game on a lonely research station. Keep systems running, manage crew morale and uncover why the relay went silent.",
+    "genre": "Survival",
+    "version": "1.3.5",
+    "released": "2025-07-09",
+    "tier": "plus",
+    "file": "quiet-orbit.zip",
+    "requirements": "Windows 10 64-bit, 8 GB RAM, DirectX 11 GPU"
+  },
+  {
+    "id": "rustline-racers",
+    "title": "Rustline Racers",
+    "tagline": "Desert tracks. Homemade engines.",
+    "description": "Arcade rally across salt flats and canyon roads. Tune scrap-built cars and race ghost times in short, punchy stages.",
+    "genre": "Racing",
+    "version": "1.0.0",
+    "released": "2025-09-01",
+    "tier": "free",
+    "file": "rustline-racers.zip",
+    "requirements": "Windows 10 64-bit, 8 GB RAM, DirectX 11 GPU"
+  }
+]

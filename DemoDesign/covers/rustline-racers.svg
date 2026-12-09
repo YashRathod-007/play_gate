@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <rect width="600" height="800" fill="#C9733A"/>
+  <circle cx="430" cy="210" r="90" fill="#F6D58E"/>
+  <polygon points="0,520 600,440 600,800 0,800" fill="#9C4F22"/>
+  <rect x="170" y="400" width="260" height="52" rx="10" fill="#25232A"/>
+  <circle cx="225" cy="458" r="30" fill="#25232A"/><circle cx="375" cy="458" r="30" fill="#25232A"/>
+  <circle cx="225" cy="458" r="12" fill="#C9733A"/><circle cx="375" cy="458" r="12" fill="#C9733A"/>
+  <text x="40" y="720" fill="#FFFFFF" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700">Rustline Racers</text>
+</svg>

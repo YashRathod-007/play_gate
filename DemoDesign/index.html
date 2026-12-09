@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Play Gate</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237541B8'/%3E%3Cpath d='M24 18l22 14-22 14V18z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Login -->
+  <main id="login-view" class="login">
+    <section class="login-panel">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237541B8'/%3E%3Cpath d='M24 18l22 14-22 14V18z' fill='%23fff'/%3E%3C/svg%3E" alt="Play Gate" class="login-logo">
+      <h1>Welcome to Play Gate</h1>
+      <p class="muted">Enter your activation key to open your game library.</p>
+      <form id="login-form" autocomplete="off">
+        <label for="key">Activation key</label>
+        <input id="key" name="key" type="text" placeholder="PG-XXXX-XXXX-XXXX" spellcheck="false" required>
+        <p id="login-error" class="error" role="alert" hidden></p>
+        <button class="btn btn-primary btn-block" type="submit">Sign in</button>
+      </form>
+      <p class="hint">Portfolio demo keys: <code>PG-DEMO-2026-FREE</code> or <code>PG-DEMO-2026-PLUS</code></p>
+    </section>
+    <aside class="login-art" aria-hidden="true">
+      <div class="art-grid" id="art-grid"></div>
+    </aside>
+  </main>
+
+  <!-- App shell -->
+  <div id="app-view" class="app" hidden>
+    <aside class="sidebar">
+      <div class="brand"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237541B8'/%3E%3Cpath d='M24 18l22 14-22 14V18z' fill='%23fff'/%3E%3C/svg%3E" alt=""><span>Play Gate</span></div>
+      <nav>
+        <button class="nav-item active" data-filter="all">
+          <svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Library
+        </button>
+        <button class="nav-item" data-filter="free">
+          <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>Included
+        </button>
+        <button class="nav-item" data-filter="plus">
+          <svg viewBox="0 0 24 24"><path d="M7 11V8a5 5 0 0110 0v3h1a1 1 0 011 1v8a1 1 0 01-1 1H6a1 1 0 01-1-1v-8a1 1 0 011-1zm2 0h6V8a3 3 0 00-6 0z"/></svg>Plus
+        </button>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="account">
+          <span class="muted small">Signed in with</span>
+          <strong id="account-label"></strong>
+        </div>
+        <button id="logout" class="btn btn-ghost btn-block">Sign out</button>
+      </div>
+    </aside>
+
+    <section class="main">
+      <header class="topbar">
+        <h2 id="page-title">Library</h2>
+        <input id="search" class="search" type="search" placeholder="Search games">
+      </header>
+
+      <div id="library" class="content">
+        <div id="grid" class="grid"></div>
+        <p id="empty" class="muted" hidden>No games match your search.</p>
+      </div>
+
+      <div id="details" class="content" hidden></div>
+    </section>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

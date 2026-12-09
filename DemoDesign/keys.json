@@ -1,0 +1,6 @@
+[
+  { "id": "demo-free", "tier": "free", "label": "Demo Free", "sha256": "9701b10d7f90ffc54fb17857b5f77ddc9c6afb486bc61901a53783ce1fcf00e3" },
+  { "id": "demo-plus", "tier": "plus", "label": "Demo Plus", "sha256": "31cd860346592e112192db84c46df3f571f7ef2aabfd1045ae6a8c832709f1c2" },
+  { "id": "test-free", "tier": "free", "label": "Test Free", "sha256": "de3c3de394b27e652bf7107e30f9503e724eebc1f66a12952bcd04e73b4f9180" },
+  { "id": "test-plus", "tier": "plus", "label": "Test Plus", "sha256": "7835415230209b6aa74619441a89b3a8018072c3aea299d8f9f408472d217edc" }
+]

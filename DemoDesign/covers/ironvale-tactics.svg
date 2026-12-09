@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <rect width="600" height="800" fill="#3A4A3F"/>
+  <polygon points="0,560 160,300 300,480 440,260 600,560" fill="#52665A"/>
+  <polygon points="0,640 200,420 360,560 600,380 600,800 0,800" fill="#2A352D"/>
+  <polygon points="300,170 340,190 340,230 300,250 260,230 260,190" fill="#E8D8A0"/>
+  <text x="40" y="720" fill="#FFFFFF" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700">Ironvale Tactics</text>
+</svg>

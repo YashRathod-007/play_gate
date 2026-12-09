@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <rect width="600" height="800" fill="#DDE6EE"/>
+  <polygon points="150,640 230,380 310,640" fill="#2F4A44"/>
+  <polygon points="270,660 370,300 470,660" fill="#264038"/>
+  <polygon points="400,640 470,420 540,640" fill="#2F4A44"/>
+  <rect x="0" y="640" width="600" height="160" fill="#fff"/>
+  <circle cx="480" cy="150" r="48" fill="#fff"/>
+  <text x="40" y="720" fill="#25232A" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700">Hollow Pines</text>
+</svg>

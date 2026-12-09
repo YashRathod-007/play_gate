@@ -1,0 +1,10 @@
+{
+  "name": "play-gate-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "covers": "node make-covers.js"
+  }
+}

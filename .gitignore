@@ -1,0 +1,13 @@
+.env
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+*.enc
+*.log
+dist/
+build/
+DemoDesign/files/
+license_app.zip
+.DS_Store
+Thumbs.db
