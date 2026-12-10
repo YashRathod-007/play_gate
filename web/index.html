@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PlayGate — Licensed File Delivery</title>
+  <link rel="icon" href="./assets/logo.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <img src="./assets/logo.png" alt="PlayGate">
+        <span>PlayGate</span>
+      </a>
+      <nav class="nav">
+        <a href="#features">How It Works</a>
+        <a href="#download">Download</a>
+        <a href="#request">Request Access</a>
+        <a href="#status">Status</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill">1-PC Licensed Delivery • Windows 10/11</span>
+          <h1>Secure access to your PlayGate package.</h1>
+          <p class="muted lead">
+            Download the lightweight Windows client, request access with your email, and receive your personal activation key once approved. Each key locks permanently to your PC.
+          </p>
+          <div class="hero-actions">
+            <a href="#request" class="btn btn-primary">Request Access</a>
+            <a href="#download" class="btn btn-ghost">Download for Windows</a>
+          </div>
+        </div>
+        <div class="card preview-card">
+          <div class="preview-head">
+            <img src="./assets/logo.png" alt="PlayGate" class="preview-logo">
+            <div>
+              <strong>PlayGate Client</strong>
+              <div class="muted small" data-version-size>v1.0.0 • 23.91 MB</div>
+            </div>
+          </div>
+          <ul class="check-list">
+            <li>Encrypted cloud delivery — no plaintext bundled in app</li>
+            <li>One-click folder picker &amp; saved destination</li>
+            <li>Automatic 1-PC hardware lock</li>
+            <li>Activation key emailed immediately on approval</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <h2>How it works</h2>
+        <div class="three-col">
+          <div class="card feature-card">
+            <span class="step-num">1</span>
+            <h3>Request Access</h3>
+            <p class="muted">Enter your email address and an optional short note below to submit an access request.</p>
+          </div>
+          <div class="card feature-card">
+            <span class="step-num">2</span>
+            <h3>Get Approved</h3>
+            <p class="muted">Once approved by the admin, your <code>PG-XXXX-XXXX-XXXX</code> key is emailed to you automatically.</p>
+          </div>
+          <div class="card feature-card">
+            <span class="step-num">3</span>
+            <h3>Activate &amp; Extract</h3>
+            <p class="muted">Open <strong>PlayGate.exe</strong>, enter your email + key, and extract directly to your chosen folder.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section id="download" class="section section-alt">
+      <div class="container">
+        <div class="card download-card">
+          <div>
+            <span class="pill">Windows 10 / 11 (64-bit)</span>
+            <h2>Download PlayGate</h2>
+            <p class="muted">Extract the ZIP and run <strong>PlayGate.exe</strong> — no Python or extra runtimes required.</p>
+            <div class="meta-row">
+              <span><strong>Version:</strong> <span data-version>v1.0.0</span></span>
+              <span><strong>Size:</strong> <span data-size>23.91 MB</span></span>
+            </div>
+            <div class="hash-box">
+              <span class="small muted">SHA-256:</span>
+              <code id="exe-sha256"></code>
+            </div>
+            <p class="small muted smartscreen">
+              Windows SmartScreen note: If Windows shows <em>"Windows protected your PC"</em>, click <strong>More info → Run anyway</strong>.
+            </p>
+          </div>
+          <div class="download-cta">
+            <a id="download-btn" href="#" class="btn btn-primary btn-lg" target="_blank" rel="noopener">
+              Download PlayGate-Windows.zip
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Request Access -->
+    <section id="request" class="section">
+      <div class="container request-container">
+        <form id="order-form" class="card form-card" novalidate>
+          <span class="pill">Access Request</span>
+          <h2>Request an Activation Key</h2>
+          <p class="muted">Enter the email you will use in <strong>PlayGate.exe</strong>. Once approved, your key will be sent to your inbox.</p>
+
+          <!-- Honeypot anti-spam field -->
+          <input type="text" name="website" id="hp-website" tabindex="-1" autocomplete="off" class="hp-field" aria-hidden="true">
+
+          <label for="buyer-email">Email <span class="muted small">(required)</span></label>
+          <input id="buyer-email" name="email" type="email" placeholder="you@gmail.com" required>
+          <div id="email-hint" class="field-hint"></div>
+
+          <label for="buyer-note">Short Description <span class="muted small">(optional)</span></label>
+          <textarea id="buyer-note" name="note" rows="3" maxlength="300" placeholder="Optional note (e.g., your name, batch, or why you need access)"></textarea>
+
+          <p id="order-feedback" class="feedback" hidden></p>
+
+          <button id="order-submit" type="submit" class="btn btn-primary btn-block" style="margin-top:12px;">
+            Submit Request
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Request Status -->
+    <section id="status" class="section section-alt">
+      <div class="container">
+        <div class="card status-card">
+          <div>
+            <h2>Check Request Status</h2>
+            <p class="muted">Already submitted a request? Enter your email to check if it has been approved.</p>
+          </div>
+          <form id="status-form" class="status-form status-form-single" novalidate>
+            <input id="status-email" type="email" placeholder="Enter your email" required>
+            <button id="status-btn" type="submit" class="btn btn-primary">Check Status</button>
+          </form>
+          <p id="status-feedback" class="feedback" hidden></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="muted small">© 2026 PlayGate. 1-PC Licensed Delivery.</span>
+      <a href="./admin.html" class="muted small footer-link">Admin Panel</a>
+    </div>
+  </footer>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

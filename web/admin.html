@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PlayGate — Admin Panel</title>
+  <link rel="icon" href="./assets/logo.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="./index.html" class="brand">
+        <img src="./assets/logo.png" alt="PlayGate">
+        <span>PlayGate Admin</span>
+      </a>
+      <div class="nav">
+        <a href="./index.html">← Back to Site</a>
+        <button id="admin-logout" class="btn btn-ghost btn-sm" type="button" hidden>Sign Out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Admin Login -->
+    <section id="admin-login-section" class="admin-login-wrap">
+      <form id="admin-login-form" class="card form-card" novalidate>
+        <span class="pill">Admin Access</span>
+        <h2>Sign in to Admin Panel</h2>
+        <p class="muted small">Enter your <code>ADMIN_SECRET</code> to review requests and send activation keys.</p>
+
+        <label for="admin-secret">Admin Secret</label>
+        <input id="admin-secret" type="password" placeholder="Paste ADMIN_SECRET" required>
+
+        <p id="admin-login-error" class="feedback err" hidden></p>
+
+        <button id="admin-login-btn" type="submit" class="btn btn-primary btn-block" style="margin-top:14px;">
+          Sign In
+        </button>
+      </form>
+    </section>
+
+    <!-- Admin Dashboard -->
+    <section id="admin-dashboard" class="section" hidden>
+      <div class="admin-toolbar">
+        <div>
+          <h2>Access Requests</h2>
+          <p class="muted small" style="margin:0;">Approve a request to generate a key and email it automatically.</p>
+        </div>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <button id="refresh-btn" class="btn btn-ghost btn-sm" type="button">Refresh</button>
+        </div>
+      </div>
+
+      <div class="admin-toolbar">
+        <div class="filter-tabs" id="filter-tabs">
+          <button class="tab-btn active" data-status="ALL" type="button">All</button>
+          <button class="tab-btn" data-status="PENDING" type="button">Pending</button>
+          <button class="tab-btn" data-status="APPROVED" type="button">Approved</button>
+          <button class="tab-btn" data-status="REJECTED" type="button">Rejected</button>
+        </div>
+      </div>
+
+      <p id="admin-feedback" class="feedback" hidden style="margin-bottom:14px;"></p>
+
+      <div class="card table-wrap">
+        <table class="req-table">
+          <thead>
+            <tr>
+              <th>Request ID</th>
+              <th>Email</th>
+              <th>Description</th>
+              <th>Status</th>
+              <th>Created</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="requests-tbody"></tbody>
+        </table>
+        <p id="requests-empty" class="muted" style="padding:20px; margin:0;" hidden>No requests match this filter.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="./config.js"></script>
+  <script src="./admin.js"></script>
+</body>
+</html>

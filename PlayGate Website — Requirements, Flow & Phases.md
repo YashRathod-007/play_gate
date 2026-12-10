@@ -61,27 +61,20 @@ The website is **not** a separate system — it shares the exact same backend as
 ## 4. Phased Implementation Plan
 
 ### Phase W1: Backend Order Support (`backend/Code.gs` + Google Sheet)
-- [ ] Add **`Orders`** tab to your Google Sheet: `OrderID | Email | UTR | Name | Status | CreatedAt`
-- [ ] Update `backend/Code.gs`:
-  - Add `handleCreateOrder_(body)` with `LockService`, email/UTR validation, and duplicate-UTR rejection
-  - Add `handleOrderStatus_(body)` to return `PENDING` / `APPROVED` / `REJECTED`
+- [x] Auto-create **`Orders`** tab in `Code.gs` (`OrderID | Email | UTR | Name | Status | CreatedAt`)
+- [x] Update `backend/Code.gs` with `handleCreateOrder_`, `handleOrderStatus_`, and `approveOrderById_`
 - [ ] Re-deploy Apps Script Web App (**Manage deployments → Edit → New version**)
-- [ ] Test `create_order` and duplicate-UTR rejection from PowerShell
+- [ ] Test `create_order` and duplicate-UTR rejection
 
 ### Phase W2: Website Structure & UI (`web/` from `DemoDesign`)
-- [ ] Create `web/` folder reusing `DemoDesign`'s `#7541B8` purple theme and `app/assets/play gate logo.png`
-- [ ] Build sections in `web/index.html` & `web/style.css`:
-  - **Header / Nav:** Logo + quick links (`Features`, `Download`, `Buy Now`, `Order Status`)
-  - **Hero & Preview:** Product overview, 1-PC license badge, system requirements
-  - **Download Section:** `PlayGate.exe` download button, version, size, SHA-256, SmartScreen guide
-  - **Payment Section:** Your UPI QR image, copyable UPI ID, price, and Email + UTR submission form
-  - **Order Status Section:** Check status by Email + UTR
+- [x] Create `web/` folder reusing `DemoDesign`'s `#7541B8` purple theme and `web/assets/logo.png`
+- [x] Build sections in `web/index.html` & `web/style.css` (Header, Hero, Download, UPI Payment, Order Status)
 
 ### Phase W3: Connect Website to Apps Script (`web/app.js`)
-- [ ] Wire checkout form `fetch(APPS_SCRIPT_URL, { method: "POST", ... })` (note: use `Content-Type: text/plain` or standard JSON supported by Apps Script CORS)
-- [ ] Add real-time email & UTR validation, loading spinner, and clear success/error states
-- [ ] Wire Order Status lookup to `action: "order_status"`
-- [ ] *(Optional)* Update `tools/issue_key.mjs` so passing `--order <ORDER_ID>` also marks that row `APPROVED` in the `Orders` tab
+- [x] Wire checkout form `fetch(APPS_SCRIPT_URL, { method: "POST", ... })` using `text/plain` to avoid CORS preflight
+- [x] Add real-time email & UTR validation, honeypot field, loading state, and success/error feedback
+- [x] Wire Order Status lookup to `action: "order_status"`
+- [x] Update `tools/issue_key.mjs` with `--order <ORDER_ID>` to mark orders `APPROVED` when issuing keys
 
 ### Phase W4: Host Binary, Deploy Site & End-to-End Test
 - [ ] Upload `dist/PlayGate.exe` to **GitHub Releases** (or Cloudflare R2) and set the download URL in `web/app.js`

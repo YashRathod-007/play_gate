@@ -51,8 +51,11 @@ try {
             --windowed `
             --name PlayGate `
             --icon "app\assets\icon.ico" `
-            --add-data "app\assets\play gate logo.png;app\assets" `
+            --add-data "build\assets\play gate logo.png;app\assets" `
             --collect-all customtkinter `
+            --exclude-module unittest `
+            --exclude-module pydoc `
+            --exclude-module doctest `
             "app\main.py"
         if ($LASTEXITCODE -ne 0) { throw "PyInstaller build failed." }
     }

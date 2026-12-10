@@ -26,16 +26,20 @@ function getRequiredEnv(name) {
   return value;
 }
 
-async function registerKeyInSheet({ appsScriptUrl, adminSecret, email, key }) {
+async function registerKeyInSheet({ appsScriptUrl, adminSecret, email, key, orderId }) {
+  const payload = {
+    action: "issue",
+    admin_secret: adminSecret,
+    email,
+    key,
+  };
+  if (orderId) {
+    payload.order_id = orderId;
+  }
   const response = await fetch(appsScriptUrl, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      action: "issue",
-      admin_secret: adminSecret,
-      email,
-      key,
-    }),
+    body: JSON.stringify(payload),
     redirect: "follow",
   });
 
@@ -144,11 +148,14 @@ async function sendKeyEmail({ smtpHost, smtpPort, smtpUser, smtpPass, senderName
 }
 
 async function main() {
-  const rawEmail = process.argv[2]?.trim().toLowerCase();
+  const args = process.argv.slice(2);
+  const rawEmail = args[0]?.trim().toLowerCase();
   if (!rawEmail || !rawEmail.includes("@")) {
-    console.error("Usage: node tools/issue_key.mjs <buyer-email@example.com>");
+    console.error("Usage: node tools/issue_key.mjs <buyer-email@example.com> [--order ORD-XXXXXXXX]");
     process.exit(1);
   }
+  const orderFlagIdx = args.indexOf("--order");
+  const orderId = orderFlagIdx !== -1 ? args[orderFlagIdx + 1]?.trim().toUpperCase() : "";
 
   const smtpHost = getRequiredEnv("SMTP_HOST");
   const smtpPort = getRequiredEnv("SMTP_PORT");
@@ -163,7 +170,7 @@ async function main() {
   const key = generateActivationKey();
 
   console.log(`Registering key ${key} for ${rawEmail} in Google Sheets...`);
-  await registerKeyInSheet({ appsScriptUrl, adminSecret, email: rawEmail, key });
+  await registerKeyInSheet({ appsScriptUrl, adminSecret, email: rawEmail, key, orderId });
 
   console.log(`Sending activation email via Nodemailer (${smtpHost}) to ${rawEmail}...`);
   const info = await sendKeyEmail({
